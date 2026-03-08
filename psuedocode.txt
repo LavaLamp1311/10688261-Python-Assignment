@@ -1,0 +1,92 @@
+import time
+import random as r
+correct answer  = 0
+integer list = []
+score = 0
+
+function random_list(quantity, minimum, maximum):
+	loop for quantity:
+		number = r.randint(min, max)
+		append to integer list(number)
+
+def ask_question():
+	X = sum(integer list) / length(integer list)
+	Y = r.randint (1, len(integer list))
+	Z = r.randint (1, len(integer list))
+	question list = ["What is the sum of the numbers in this list?", “What is the
+difference between the minimum and maximum numbers in this list?”, “How many
+numbers in this list are higher than X (average of list)?”, “What is the
+product of the numbers in positions Y and Z in this list?”]
+	question ID = r.randint(1,4)
+	if question ID = 1:
+		correct answer = sum(integer list)
+	if question ID = 2:
+		correct answer = max(integer list) - min(integer list)
+	if question ID = 3:
+		for number in integer list:
+			if number higher than X:
+				correct answer += 1
+	if question ID = 4:
+		correct answer = X * Y
+	return question list[question ID]
+	
+
+player name = input("Please enter your name: ")
+player ID = input("Please enter your ID number: ")
+while loop until valid difficulty:
+	difficultyQuestion = input("Welcome to this Quiz [PLAYER NAME]! Please select a difficulty")
+	if answer.lower = e:
+		difficulty = easy
+		difficulty chosen = true
+	elif m:
+		difficulty = medium
+		difficulty chosen = true
+	elif h:
+		difficulty = hard
+		difficulty chosen = true
+	else:
+		print("That is not a valid difficulty, please try again")
+		difficulty chosen = false
+print after loop finishes ("Thank you for selecting a difficulty! The quiz will now begin.")
+timestamp 1 = current time
+
+## The list format will allow the code to use less lines while still fufilling the same function
+##The list is formatted as follows: [QUESTIONS, QUANTITY, MINIMUM NUMBERS, MAXIMUM NUMBERS]
+easy = [4 questions, 3 quantity, 5 min, 10 max]
+medium = [5 questions,4 quantity,5 min,15 max]
+hard = [6 questions, 5 quantity, 10 min, 20 max]
+
+for number of questions per difficulty:
+	if last question:
+		random_list(difficulty[1] * 2, difficulty[2], difficulty[3])
+		print("!!! CHALLENGE QUESTION !!!")
+		print(ask_question(integer list))
+		print(integer list)
+		player answer = input("Please enter answer: ")
+		if player answer is digit:
+			convert player answer to int
+			if player answer DOESNT = correct answer:
+				print("Incorrect! The answer was correct answer")
+			elif player answer = correct answer:
+				print("Correct!")
+				score += 1
+	random_list(difficulty[1], difficulty[2], difficulty[3])
+	print(ask_question(integer list))
+	print(integer list)
+	player answer = input("Please enter answer: ")
+	if player answer is digit:
+		convert player answer to int
+		if player answer DOESNT = correct answer:
+			print("Incorrect! The answer was correct answer")
+		elif player answer = correct answer:
+			print("Correct!")
+			score += 1
+
+timestamp 2 = current time after quiz complete
+total time = timestamp 2 - timestamp 1
+results = score * 20
+print("Test Complete! You took total time seconds!")
+print("You scored results% (score / 5 questions correct))
+if score = 5:
+	print("Perfect score, well done!")
+print("Average of (total time / 5) seconds per question.")
